@@ -1,5 +1,5 @@
 # Functional Programming
-* [Home](https://github.com/DeefDeMeef/functional-programming/wiki/home)
+* [Home](https://github.com/DeefDeMeef/functional-programming/wiki)
 ## Content
 * [Introduction](https://github.com/DeefDeMeef/functional-programming/wiki/Introduction)
 * [Concept](https://github.com/DeefDeMeef/functional-programming/wiki)
