@@ -1,1 +1,1 @@
-**Davey Zaal | Functional Programming | Blok Tech | CMD 2021**
+**Davey Zaal | Functional Programming | CMD 2021**
