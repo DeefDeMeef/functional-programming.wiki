@@ -8,6 +8,10 @@ Op deze wiki kan je alles vinden wat ik heb gedaan en geleerd heb bij de tech tr
 * [Tech track dataset.json week 1](https://github.com/DeefDeMeef/functional-programming/wiki#tech-track-datasetjson)
 * [Spotify Player week 2](https://github.com/DeefDeMeef/functional-programming/wiki#spotify-player-week-2)
 
+## Disclaimer voor week 2
+De app werkt niet online voor iedere user aangezien ik mensen moet inviten vanuit het spotify developer dashboard.
+https://developer.spotify.com/community/news/2021/05/27/improving-the-developer-and-user-experience-for-third-party-apps/
+
 ## Wat is functional programming?
 Functional programming is een programming paradigma waarmee een taak word volbracht doormiddel van functies in functies. Hetgeen dat deze methode zo krachtig maakt is dat je een programma kan schrijven die in een patroon van stappen word uitgevoerd, per stap word er bijvoorbeeld iets van de data gemodificeerd. Dit is erg handig aangezien de data er MOET zijn anders gaan de stap niet naar de volgende, hierdoor weet je dat de laatste stap (mocht deze behaald worden) altijd de juiste data moet hebben.
 
