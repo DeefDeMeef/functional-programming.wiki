@@ -9,7 +9,7 @@ Soms moet je bij programmeren meerdere functies in een bepaalde volgorde uitvoer
 Het voordeel van het op deze manier doen is dat de functie wacht op data van een andere functie terwijl als je dit afzonderlijk zou uitvoeren de ene functie misschien sneller klaar kan zijn dan de andere, hierdoor gaat het een beetje stroef lopen en krijg je niet de gewenste output.
 
 Hieronder is een voorbeeld van chaining die ik heb toegepast in 1 van mijn codes, in de code comments leg ik uit wat er per stap gebeurd.
-
+Mocht je dit voorbeeld in de webpagina willen zien is hier de link: [Tech track dataset chaining](https://deefdemeef.github.io/functional-programming/week1/)
 ```js
 const parseData = async () => {
 // hier maak ik een nieuwe promise aan, een promise is eigenlijk een belofte voor de toekomst. We verwachten dus dat er data terugkomt of een 
