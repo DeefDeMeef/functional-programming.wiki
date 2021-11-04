@@ -15,3 +15,8 @@ Vandaag kregen we een presentatie over hoe je een goede wiki/documentatie kan sc
 ## Dag 4
 
 Vandaag kregen we een presentatie over chaining & cleaning, hierbij gingen we voornamelijk in op het 'chaining' gedeelte. Bij het voorbeeld werd kort uitgelegd wat een promise is en hoe je hiermee functies aan elkaar kan chainen. Ik vond dit erg interessant en wilde dit graag proberen aangezien ik eerst fetch als me promise gebruikte met .then(). Eenmaal begonnen met het refactoren kwam ik erachter dat deze methode heel fijn werkt en heb toen nog extra functies geschreven om mijn gewenste output te krijgen. 
+
+Dit had ik eerst:
+```js
+fetch(url).then((response) => { if (response.ok) { return response.json(); } else { throw new Error("Something went wrong"); } }) .then((responseJson) => { // Do something with the response }) .catch((error) => { console.log(error); });
+```
