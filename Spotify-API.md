@@ -27,3 +27,9 @@ repeat_state: "off"
 shuffle_state: false
 timestamp: 1636016074822
 ```
+
+## Authentication
+Om de Spotify API te kunnen gebruiken en data op te kunnen vragen heb je een bearer token nodig, om deze te krijgen moet een gebruiker inloggen. Ik heb dit op een simpele manier opgelost en React hiervoor gebruikt om state changing te zien. Wanneer een gebruiker inlogt op de applicatie word hij teruggestuurd naar dezelfde url maar dit keer met parameters, vervolgens heb ik een functie gemaakt die deze parameters uit elkaar haalt zodat deze bruikbaar zijn. Voor nu gebruik ik alleen de access_token en doe ik niks met de expire time om een refresh token op te halen simpelweg omdat ik hier geen tijd meer voor had.
+
+## Spotify developer dashboard
+Om Spotify api calls te kunnen maken moet je de applicatie registreren bij Spotify. Dit is erg makkelijk, je maakt een project aan en vervolgens krijg je credentails zoals een clienId van Spotify. Deze credentials moet je in je code verwerken om calls te maken. Verder is het enige wat je nog moet doen is een redirect toevoegen aan het developer dashboard zodat spotify weet waar hij de gebruiker heen moet sturen als de authenticatie goed is.
