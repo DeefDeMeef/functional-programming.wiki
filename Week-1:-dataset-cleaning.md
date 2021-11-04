@@ -78,16 +78,18 @@ const connectColorToHex = (obj) => {
   let colorValues = [];
   // zet de values in alfabetische volgorde
   obj.sort();
-
+  // zoek de bijbehorende hex kleur op basis van de naam, hierbij gebruik ik de lookUpTable bovenaan de code
   for (let i = 0; obj.length > i; i++) {
     let myObj = hexArr.find((col) => col.kleur === obj[i]);
     colorValues.push(myObj);
   }
-
+  
+  // return het nieuwe object
   return colorValues;
 };
 
 const createColorTable = (obj) => {
+  // vervolgens wil ik de schone data in een tabel laten zien in de dom
   let table = document.createElement("table");
   obj.forEach((element) => {
     const tr = table.insertRow();
