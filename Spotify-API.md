@@ -15,7 +15,7 @@ Een voorbeeld van een data fetch met de Spotify web sdk is als volgt:
   }
 ```
 Dit stukje code returned het liedje dat op dat moment word afgespeeld op de user zijn Spotify. Een verwachte output zou als volgt kunnen zijn:
-```json
+```js
 actions: {disallows: {…}}
 context: null
 currently_playing_type: "track"
