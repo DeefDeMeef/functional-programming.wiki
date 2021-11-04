@@ -105,3 +105,12 @@ const createColorTable = (obj) => {
 parseData();
 ```
 
+## Resultaat
+
+Dit is het uiteindelijke resultaat van de eerste week:
+[Week 1: resultaat](https://deefdemeef.github.io/functional-programming/week1/)
+
+## Wishlist
+Er waren nog een paar dingetjes die ik graag had willen doen namelijk:
+- Per kleur een kolom maken zodat je een soort bar chart krijgt.
+- De functie colorToHex refactoren aangezien ik nu een nieuw object maak en deze return, volgensmij kan dit netter door me for loop te returnen maar dat weet ik niet zeker
