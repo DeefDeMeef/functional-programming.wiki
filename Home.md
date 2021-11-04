@@ -14,5 +14,7 @@ Functional programming is een programming paradigma waarmee een taak word volbra
 
 We hebben met de hele klas een vragenlijst ingevuld en deze is vervolgens aan ons teruggegeven als dataset. Aan ons de vraag of we deze data konden opschonen aangezien deze nu rauw was (hoofdletters, vraagtekens, random spaties oftwel een zooitje). Met behulp van de funcional programming methode moesten we dit oplossen.
 
+![Imgur](https://i.imgur.com/Wr83jCZ.png)
+
 
 
