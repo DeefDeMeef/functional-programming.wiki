@@ -11,61 +11,57 @@ Ik heb gekozen om met de Spotify API te werken omdat ik deze erg interessant von
 Ik vind het makkelijker om code uit te leggen door het in de code te vertellen aan de hand van comments dus in de snippet hieronder de toelichting:
 
 ```js
-useEffect(() => {
-    if (hash.access_token) {
-      if (count === 0) getData();
-      const refreshData = tickerInterval();
-      return () => clearInterval(refreshData);
-    }
-  }, []);
-
-  const tickerInterval = () => {
-    const interval = setInterval(() => {
-      setCount((count) => count + 1);
-      getData();
-    }, 3000);
-    return interval;
-  };
-
   const getData = async () => {
     if (count === 0) setLoading(true);
     try {
+      // voer de functie getCurrentPlayingTrack uit in spotifyProvider
       await spotifyProvider
         .getCurrentPlayingTrack(hash.access_token)
         .then((player) => {
+          // als dit gelukt is zet het resultaat in de state maar set deze nog niet
           state.player = player;
           console.log(player);
+          // geef de player door naar de volgende functie
           return player;
         })
         .then((res) => {
+          // voer de volgende spotifyProvider functie uit om artist data op te halen, geef de artist id van de player mee
           const artist = spotifyProvider.getArtistData(hash.access_token, res.item.artists[0].id);
           return artist;
         })
         .then((data) => {
+          // om de followers netjes te tonen voer een functie uit om dit met komma's te seperaten
           let clean = cleanDataFunctions.integerSeperator(data);
           return clean;
         })
         .then((res) => {
+          // reken het percentage uit van populariteit
           let percentage = cleanDataFunctions.getPopularityPercentage(res);
           return percentage;
         })
         .then((percentage) => {
+          // op basis van het percentage voeg de data toe aan het object in woorden
           let popularity = cleanDataFunctions.getPopularityEmotion(percentage);
+          // voeg de popularity toe aan de state maar set deze nog niet
           state.artist = popularity;
           return popularity;
         });
 
       if (state.artist) {
+        // deze functie had in de chain moeten staan, echter had ik een error en geen tijd meer om dit te fixen dus dan maar zo
         const relatedArtists = await spotifyProvider.getRelatedArtists(
           hash.access_token,
           state.player.item.artists[0].id
         );
+        // voeg toe aan state maar set nog niet
         state.relatedArtists = relatedArtists;
       }
-
+      // set state met de nieuwe objecten zodat we dit kunnen laten zien in de dom
       setState(state);
       if (!loading) setLoading(false);
     } catch (err) {
+      // if error setError in state zodat je dit kan tonen in de dom
+      setError(err.message);
       setLoading(false);
     }
   };
