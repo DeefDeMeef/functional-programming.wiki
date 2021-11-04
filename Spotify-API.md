@@ -1,6 +1,6 @@
 Voor week 2 heb ik gewerkt met de Spotify api en React. Ik heb gekozen om dit met React te doen omdat ik hier graag meer over wil leren aangezien dit steeds vaker word gebruikt, ook gebruiken ze React vaak bij het bedrijf waar ik werk en ik wil hierom ook graag meer kennis hierover op doen om aan leukere projecten te werken. /
 Een voorbeeld van data ophalen van de Spotify server met de web sdk:
-``js
+```js
    const getCurrentPlayingTrack = async (token) => {
     let response = await fetch("https://api.spotify.com/v1/me/player", {
       method: "get",
@@ -13,7 +13,7 @@ Een voorbeeld van data ophalen van de Spotify server met de web sdk:
     if (response.ok) return response.json();
     else return null;
   }
-``
+```
 Dit stukje code returned het liedje dat op dat moment word afgespeeld op de user zijn Spotify. Een verwachte output zou als volgt kunnen zijn:
 ```json
 actions: {disallows: {…}}
