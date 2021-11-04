@@ -1,18 +1,18 @@
 We hebben een peer review gedaan met ons support groepje, hier kwam het volgende uit
 
-## Issue 1
+### Issue 1
 
 ![Issue-1](https://i.imgur.com/JfjEaXG.png)
 
 Ik kreeg als feedback dat me readme onduidelijk was, dat klopt helemaal omdat ik dit als een soort kladblok heb gebruikt. Echter heb ik nu de readme aangepast naar een installatie guide en me wiki uitgeschreven naar wat ik heb gedaan.
 
-## Issue 2
+### Issue 2
 
 ![Issue-2](https://i.imgur.com/Bh6odON.png)
 
 Dit was een bug in de installatie en gaf een statuscode 403, de server begreep de request maar de authorization was niet goed. Ik heb vervolgens geprobeerd om dit te fixen door me authorisatie flow anders te schrijven. Ik weet niet of het nu wel werkt, het kon ook liggen aan de npm versie van Melvin.
 
-## Issue 3
+### Issue 3
 
 ![Issue-3](https://i.imgur.com/chyipJa.png)
 
