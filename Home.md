@@ -13,7 +13,9 @@ Functional programming is een programming paradigma waarmee een taak word volbra
 
 ## tech-track-dataset.json
 
-We hebben met de hele klas een vragenlijst ingevuld en deze is vervolgens aan ons teruggegeven als dataset. Aan ons de vraag of we deze data konden opschonen aangezien deze nu rauw was (hoofdletters, vraagtekens, random spaties oftwel een zooitje). Met behulp van de functional programming methode moesten we dit oplossen. 
+We hebben met de hele klas een vragenlijst ingevuld en deze is vervolgens aan ons teruggegeven als dataset. Aan ons de vraag of we deze data konden opschonen aangezien deze nu rauw was (hoofdletters, vraagtekens, random spaties oftwel een zooitje). Met behulp van de functional programming methode moesten we dit oplossen.
+
+[Klik hier om meer te lezen over week 1](https://github.com/DeefDeMeef/functional-programming/wiki/Week-1:-dataset-cleaning)
 
 ![Imgur](https://i.imgur.com/Wr83jCZ.png)
 
