@@ -8,6 +8,8 @@ Ik heb gekozen om met de Spotify API te werken omdat ik deze erg interessant von
 
 ## Hoe heb ik dit gedaan?
 
+Ik heb gebruik gemaakt van classes in javascript om functies te importeren of exporten dus als er bijvoorbeeld staat  spotifyProvider of cleanDataFunction dan staat die functie in een andere file. Op deze pagina ligt ik dat nog kort toe.
+
 Ik vind het makkelijker om code uit te leggen door het in de code te vertellen aan de hand van comments dus in de snippet hieronder de toelichting:
 
 ```js
@@ -65,6 +67,79 @@ Ik vind het makkelijker om code uit te leggen door het in de code te vertellen a
       setLoading(false);
     }
   };
+```
+
+### SpotifyProvider
+
+```js
+// voor nu 1 api call aangezien de rest hetzelfde is
+class SpotifyProvider {
+  // spotify API calls
+  async getCurrentPlayingTrack(token) {
+    let response = await fetch("https://api.spotify.com/v1/me/player", {
+      method: "get",
+      headers: {
+        Accept: "application/json, text/plain, */*",
+        "Content-Type": "application/json",
+        Authorization: "Bearer " + token,
+      },
+    });
+    // if statuscode 200 return response ander null, hierdoor laat de frontend ook niks zien omdat het null is en de components dan niet
+    // renderen
+    if (response.ok) return response.json();
+    else return null;
+  }
+}
+
+export default new SpotifyProvider();
+```
+
+### DataCleanupFunctions
+
+```js
+class CleanDataFunctions {
+  integerSeperator(data) {
+    // normale duizendtal notatie geen idee hoe het heet maar het word 1,000,000 ipv 1000000
+    data.followers.total = data.followers.total.toString().replace(/(\d)(?=(\d{3})+(?!\d))/g, "$1,");
+    return data;
+  }
+
+  getPopularityPercentage(data) {
+    // reken percentage uit
+    const percentage = (data.popularity * 100) / 100;
+    data.percentage = percentage;
+    return data;
+  }
+
+  getPopularityEmotion(data) {
+    // switch case om te zeggen hoe bekend iemand is in woorden
+    const x = data.popularity;
+    switch (true) {
+      case x < 20:
+        data.emotion = "Niet bekend 🥺";
+        break;
+      case x >= 20 && x <= 40:
+        data.emotion = "Niet zo bekend 🙂";
+        break;
+      case x >= 40 && x <= 60:
+        data.emotion = "Gemiddeld bekend 😊";
+        break;
+      case x >= 60 && x <= 80:
+        data.emotion = "Best bekend 😄";
+        break;
+      case x >= 80 && x <= 100:
+        data.emotion = "Mega bekend 🤩";
+        break;
+      default:
+        data.emotion = "Laden...";
+        break;
+    }
+    return data;
+  }
+}
+
+export default new CleanDataFunctions();
+
 ```
 
 ## Resultaat
