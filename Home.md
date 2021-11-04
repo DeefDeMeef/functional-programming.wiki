@@ -23,6 +23,10 @@ We hebben met de hele klas een vragenlijst ingevuld en deze is vervolgens aan on
 
 Voor de 2e week moesten we met een externe api werken en hiermee data opvragen. Dit heb ik gedaan met de Spotify API. De applicatie is eigenlijk vrij simpel qua wat het doet. Je logt in met je spotify account en speelt vervolgens muziek af op je spotify account, dan zie je het huidige nummer dat je luistert en de artiest daarvan met wat data die opgeschoond is. Als je het nummer veranderd op Spotify zal deze ook in de applicatie veranderen en dan zie je dus andere data.
 
+[Klik hier om meer te lezen over week 2](https://github.com/DeefDeMeef/functional-programming/wiki/%E2%9B%93-Chaining)
+
 ![Imgur](https://i.imgur.com/T8i6h0B.png)
 
+## Licence
 
+MIT
