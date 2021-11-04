@@ -33,3 +33,5 @@ Om de Spotify API te kunnen gebruiken en data op te kunnen vragen heb je een bea
 
 ## Spotify developer dashboard
 Om Spotify api calls te kunnen maken moet je de applicatie registreren bij Spotify. Dit is erg makkelijk, je maakt een project aan en vervolgens krijg je credentails zoals een clienId van Spotify. Deze credentials moet je in je code verwerken om calls te maken. Verder is het enige wat je nog moet doen is een redirect toevoegen aan het developer dashboard zodat spotify weet waar hij de gebruiker heen moet sturen als de authenticatie goed is.
+
+![Imgur](https://i.imgur.com/ajGFk3H.png)
