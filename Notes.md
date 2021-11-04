@@ -1,3 +1,5 @@
+## Niet belangrijk
+
 **Spotify artist data:**
 - external_urls > spotify uri
 - followers > total:int
