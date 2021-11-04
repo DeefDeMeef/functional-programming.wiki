@@ -3,8 +3,8 @@
 Op deze wiki kan je alles vinden wat ik heb gedaan en geleerd heb bij de tech track van Datavisualisatie. Voornamelijk over het concept functional programming, ik ga proberen deze manier van coden toe te lichten aan de hand van uitleg en voorbeelden.
 
 ## Fast Travel ⚡️
-* [Introduction](https://github.com/DeefDeMeef/functional-programming/wiki/Introduction)
-* [Concept](https://github.com/DeefDeMeef/functional-programming/wiki)
+* [Wat is functional programming](https://github.com/DeefDeMeef/functional-programming/wiki#wat-is-functional-programming)
+* [Tech track dataset.json](https://github.com/DeefDeMeef/functional-programming/wiki#tech-track-datasetjson)
 * [Assignment: clean the dataset](https://github.com/DeefDeMeef/functional-programming/wiki)
 
 ## Wat is functional programming?
