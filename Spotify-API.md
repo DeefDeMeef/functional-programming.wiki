@@ -1,4 +1,4 @@
-Voor week 2 heb ik gewerkt met de Spotify api en React. Ik heb gekozen om dit met React te doen omdat ik hier graag meer over wil leren aangezien dit steeds vaker word gebruikt, ook gebruiken ze React vaak bij het bedrijf waar ik werk en ik wil hierom ook graag meer kennis hierover op doen om aan leukere projecten te werken. /
+Voor week 2 heb ik gewerkt met de Spotify api en React. Ik heb gekozen om dit met React te doen omdat ik hier graag meer over wil leren aangezien dit steeds vaker word gebruikt, ook gebruiken ze React vaak bij het bedrijf waar ik werk en ik wil hierom ook graag meer kennis hierover op doen om aan leukere projecten te werken. \
 Een voorbeeld van data ophalen van de Spotify server met de web sdk:
 ```js
    const getCurrentPlayingTrack = async (token) => {
