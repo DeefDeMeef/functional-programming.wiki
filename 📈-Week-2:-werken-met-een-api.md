@@ -71,6 +71,7 @@ Ik vind het makkelijker om code uit te leggen door het in de code te vertellen a
 
 Dit is het uiteindelijke resultaat van de tweede week:
 [Week 2: resultaat](https://functional-programming-6oyx6.ondigitalocean.app/)
+![Imgur](https://i.imgur.com/T8i6h0B.png)
 
 ## 🪲 Bekende bugs
 
